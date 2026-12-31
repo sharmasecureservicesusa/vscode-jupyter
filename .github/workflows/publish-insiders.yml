@@ -1,16 +1,6 @@
 name: Publish Insiders
 
-on:
-#  schedule:
-    # Every day at midnight
-#    - cron:  '0 0 * * *'
-  workflow_dispatch:
-    inputs:
-      confirmation:
-        description: 'Publish to VSCode marketplace?'
-        required: true
-        default: 'no'
-
+on: workflow_dispatch
 env:
   PYTHON_VERSION: 3.8
   VSIX_NAME: ms-toolsai-jupyter-insiders.vsix
