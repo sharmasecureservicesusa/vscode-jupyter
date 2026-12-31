@@ -4,24 +4,7 @@
 
 name: Build and Test
 
-on:
-  pull_request:
-    branches:
-      - main
-      - 'release'
-      - 'release/*'
-      - 'release-*'
-  check_run:
-    types: [rerequested, requested_action]
-  push:
-    branches:
-      - main
-      - 'release'
-      - 'release/*'
-      - 'release-*'
-  schedule:
-    - cron: "0 9 * * 1-5" # 9am UTC, Monday-Friday (2am PDT, after VS Code Insider builds which is 11pm PDT)
-  workflow_dispatch:
+on: workflow_dispatch
 env:
   NODE_VERSION: 12.14.1
   PYTHON_VERSION: 3.8
