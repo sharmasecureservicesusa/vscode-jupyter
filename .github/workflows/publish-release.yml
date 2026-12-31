@@ -1,14 +1,6 @@
 name: Publish Release
 
-on:
-  # Allow dispatch so can publish from github actions
-  workflow_dispatch:
-    inputs:
-      branch:
-        description: 'Branch to publish?'
-        required: true
-        default: 'unknown'
-
+on: workflow_dispatch
 env:
   PYTHON_VERSION: 3.8
   VSIX_NAME: ms-toolsai-jupyter-release.vsix
